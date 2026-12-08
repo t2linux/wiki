@@ -56,7 +56,7 @@ It is also useful when boot doesn't work and the keyboard is required for debugg
 To do this, you must ensure `t2bce_vhci`, `t2bce_core`, and `t2bce_dma` are included in the initial ramdisk.
 The steps to be followed vary depending upon the initramfs module loading mechanism used by your distro. Some examples are given as follows:
 
-- On systems with `initramfs-tools` (all Debian-based distros):
+- On systems with `initramfs-tools` (Debian and older Ubuntu releases):
 
     1. Run `sudo su` to open a shell as root.
 
@@ -84,7 +84,7 @@ The steps to be followed vary depending upon the initramfs module loading mechan
 
     3. Run `sudo mkinitcpio -P`.
 
-- On systems with `dracut` (Commonly used on EndeavourOS and Fedora):
+- On systems with `dracut` (Commonly used on EndeavourOS, Fedora and Ubuntu 26.04 or newer):
 
     1. Run the following to create a dracut configuration file which loads the t2bce VHCI stack on early boot:
 
