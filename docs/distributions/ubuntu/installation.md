@@ -51,6 +51,12 @@ In most cases, Wi-Fi and Bluetooth should work once you have installed. If not, 
 
 If these methods do not work, follow [this guide](https://wiki.t2linux.org/guides/wifi-bluetooth/) to get firmware for Wi-Fi and Bluetooth.
 
+## Disk encryption (LUKS)
+
+If you enabled disk encryption in the installer, the built-in keyboard may not work at the passphrase prompt.
+To fix this, follow [Make modules load on early boot](https://wiki.t2linux.org/guides/postinstall/#make-modules-load-on-early-boot).
+Ubuntu 26.04 and newer use `dracut`.
+
 ## Configuring the Touch Bar
 
 If your Mac has a Touch Bar, then you can install the `tiny-dfr` app by running `sudo apt update && sudo apt install tiny-dfr` to set up the Touch Bar. Make sure you restart your Mac after installing the app.
