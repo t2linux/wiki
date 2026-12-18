@@ -39,3 +39,29 @@ If your distro uses PulseAudio by default, consider switching to PipeWire with r
 
 !!!note "Switching to headphones automatically"
     If you want headphones to be switched to automatically when they are plugged in, you should set them as the default audio sink using the settings app of your DE, `pavucontrol`, `pactl` or `wpctl`.
+
+
+### DSP speakers are very quiet / muffled (MacBook Pro 16" 2019)
+
+**Symptom:** with the DSP sink ("MacBook Pro T2 DSP Speakers") selected and
+its volume at 100%, sound is barely audible and muffled, although the
+filter-chain is loaded and the links are correct.
+
+**Cause we found:** the DSP sink feeds the raw ALSA sink
+(`alsa_output.pci-0000_04_00.3.HiFi__Speaker__sink`). Both volumes multiply
+(dB add up). The raw sink can be stuck at a low value (we saw 44% = about
+-21 dB). GNOME's sound settings only show the DSP sink, so this is invisible.
+
+**Check:**
+    pactl list sinks | grep -E "Name:|Volume:" | grep -A1 -E "effect_input|Speaker__sink"
+
+**Fix:** keep the raw sink at 100% and use the DSP sink as the only volume
+control. Lower the DSP volume first to avoid a loud peak:
+
+    pactl set-sink-volume effect_input.filter-chain-speakers 30%
+    pactl set-sink-volume alsa_output.pci-0000_04_00.3.HiFi__Speaker__sink 100%
+    pactl set-default-sink effect_input.filter-chain-speakers
+
+**Note:** after switching the default output between devices (e.g. for
+A/B tests), the raw sink was back at 44% in our case. Use `pactl
+set-default-sink` rather than the GNOME menu, and re-check.
