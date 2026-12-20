@@ -131,26 +131,26 @@
     {
       "name": "Linux Mint - Cinnamon",
       "iso": [
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-cinnamon-7.3.6-t2-noble.iso.00",
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-cinnamon-7.3.6-t2-noble.iso.01"
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-cinnamon-7.3.9-t2-resolute.iso.00",
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-cinnamon-7.3.9-t2-resolute.iso.01"
       ],
-      "sha256": "a40887f2b15ba83e43d5f3b664563b3cd601adbde2664c973962a93497c4bb8c"
+      "sha256": "b96f172190edd4c1ba49fbc4f1b375ea815c01c0cc67a6a2020e3d67dd8b667d"
     },
     {
       "name": "Linux Mint - MATE",
       "iso": [
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-mate-7.3.6-t2-noble.iso.00",
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-mate-7.3.6-t2-noble.iso.01"
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-mate-7.3.9-t2-resolute.iso.00",
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-mate-7.3.9-t2-resolute.iso.01"
       ],
-      "sha256": "16a7755bcc24a6c6d1ff8df75a10c5b5de36f2050f62b244ac68dd9f5a3fc8b6"
+      "sha256": "e9ea58be5f9beb61b80d085aa90680206896cf3745373cd56f346a7b825aef2d"
     },
     {
       "name": "Linux Mint - XFCE",
       "iso": [
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-xfce-7.3.6-t2-noble.iso.00",
-        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.6-1/linuxmint-22.3-xfce-7.3.6-t2-noble.iso.01"
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-xfce-7.3.9-t2-resolute.iso.00",
+        "https://github.com/t2linux/T2-Mint/releases/download/v7.3.9-1/linuxmint-27-xfce-7.3.9-t2-resolute.iso.01"
       ],
-      "sha256": "5bcc17ed63a43bb508352c0e0ffab5b8bd58a3604b32d623fb482a1c31bf6cab"
+      "sha256": "cecb0a285b9c6506349a7b2be1dc23bb48a3b6e6b33c742e0f3ea716a6bdb135"
     },
     {
       "name": "NixOS Gnome",
