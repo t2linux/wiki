@@ -11,7 +11,7 @@ Before proceeding further, users should note certain limitations that are curren
 
 ## Installation
 
-Currently Touch ID support is available only for Ubuntu/Debian based distributions. Follow the instructions below to set up Touch ID.
+Currently Touch ID support is available for Ubuntu/Debian and Arch based distributions. Follow the instructions below to set up Touch ID.
 
 ### Ubuntu
 
@@ -22,6 +22,23 @@ Currently Touch ID support is available only for Ubuntu/Debian based distributio
     ```bash
     sudo apt install t2-touchid
     ```
+
+### Arch Linux / EndeavourOS
+
+1. Make sure the **arch-mact2** repo is enabled in `/etc/pacman.conf`, as described in the [Arch Linux installation guide](../distributions/arch/installation.md).
+
+2. Now install the Touch ID daemon and enable it by running:
+
+    ```bash
+    sudo pacman -S t2-touchid
+    sudo mkdir -p /etc/kait2en
+    sudo cp /usr/share/kait2en/t2-touchid.conf /etc/kait2en
+    sudo systemctl enable --now kait2en-t2-touchid.service
+    ```
+
+    The service reads its settings from `/etc/kait2en/t2-touchid.conf`, so that file must exist before it starts.
+
+For a scripted setup tested on EndeavourOS with GNOME, which also adds Touch ID to `sudo` and polkit and includes a troubleshooting table, see [t2-touchid-endeavouros](https://github.com/bersinzon/t2-touchid-endeavouros).
 
 ## Enrolling fingerprints
 
