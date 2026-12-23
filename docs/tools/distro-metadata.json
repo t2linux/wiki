@@ -134,7 +134,7 @@
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-cinnamon-7.3.10-t2-resolute.iso.00",
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-cinnamon-7.3.10-t2-resolute.iso.01"
       ],
-      "sha256": "17c0cacb3bcd0a5151157d7dcdecb75c28c7039e9e134086ebe0282b64448c71"
+      "sha256": "3ad7a885ab7686f5935ca3587ecb55709665949bab59803ead7198ec852e678b"
     },
     {
       "name": "Linux Mint - MATE",
@@ -142,7 +142,7 @@
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-mate-7.3.10-t2-resolute.iso.00",
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-mate-7.3.10-t2-resolute.iso.01"
       ],
-      "sha256": "f346acb9f895ee1b65f023de49828cfa4e24272263113bc736af3055875ecf0f"
+      "sha256": "ba517aa75aa0ea73882ae7922f69f5a150a30052315615eaf66c1a60b4c2cc77"
     },
     {
       "name": "Linux Mint - XFCE",
@@ -150,7 +150,7 @@
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-xfce-7.3.10-t2-resolute.iso.00",
         "https://github.com/t2linux/T2-Mint/releases/download/v7.3.10-1/linuxmint-27-xfce-7.3.10-t2-resolute.iso.01"
       ],
-      "sha256": "19f610d1b1ce0ff83d518f01cffa60526b8c89ce3931868d1297a3b8c991bff3"
+      "sha256": "ec4148280f66455dcad702476e3b0b3f704d50523d6ad197d9098b9c93e79d42"
     },
     {
       "name": "NixOS Gnome",
