@@ -44,7 +44,7 @@ After reboot `glxinfo | grep "OpenGL renderer"` should show an Intel GPU. Runnin
 
 ## Disabling the dGPU
 
-We can take this a step further and save substantial amounts of energy by deactivating the discrete graphics card.
+We can take this a step further and save substantial amounts of energy by deactivating the discrete graphics card though note this will prevent the computer from waking from suspend.
 
 1. We will create a systemd unit that will use `vgaswitcheroo` to disable the discrete graphics card on boot. Enter the full codeblock below and execute it.
 
